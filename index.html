@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#090a16">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'nonce-6pmxpq4k1ecbHlTt5w3w0IjM7s9oFA=='; connect-src 'self' https://0.peerjs.com wss://0.peerjs.com; img-src 'self' data: blob:; style-src 'unsafe-inline'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>無限迴廊 · 私人入口</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 1 37 20 20 39 3 20Z' fill='%23a789ef'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#080916}
+body{margin:0;color:#f4f4ff;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 28%,#302454 0%,#14142c 37%,transparent 70%);font:16px/1.7 'Segoe UI','PingFang TC','Microsoft JhengHei',sans-serif;padding:22px}
+body:before{content:'';position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#9993d453 .65px,transparent 1px),radial-gradient(#e8dffe4a .8px,transparent 1px);background-size:57px 73px,103px 87px;background-position:0 0,8px 17px}
+main{position:relative;width:min(100%,420px);text-align:center;border:1px solid #524d78;background:linear-gradient(145deg,#19182fe6,#0c0d1cf5);padding:38px 30px 25px;border-radius:20px;box-shadow:0 22px 85px #04041295}
+svg{max-height:130px;display:block;margin:auto;filter:drop-shadow(0 0 18px #ae94ff77)}
+h1{font:700 33px/1.5 'Noto Serif TC',PMingLiU,serif;letter-spacing:.18em;margin:10px 0 4px;text-indent:.18em}
+p{font-size:14px;color:#c0beda;margin:18px 0}small{font-size:11px;letter-spacing:.28em;color:#bca6fc}input,button{border-radius:9px;padding:13px 15px;color:inherit;border:1px solid #615982;background:#0c0e1c;width:100%;font:inherit}
+button{background:linear-gradient(110deg,#e1d5ff,#ab90fc);font-weight:700;color:#211245;cursor:pointer;letter-spacing:.12em}button:disabled{opacity:.6}label{display:flex;align-items:center;text-align:left;margin:12px 0 17px;gap:9px;color:#c4c0dc;font-size:14px;cursor:pointer}input[type=checkbox]{width:18px;height:18px;accent-color:#bfa5ff}
+#msg{color:#f7c691;font-size:14px;overflow-wrap:anywhere}#msg:not(:empty){margin-top:15px}footer{font-size:12px;color:#a6a4c4;margin:20px 0 0}
+@media(max-width:430px){main{padding:30px 19px}h1{font-size:29px}}
+</style>
+</head>
+<body>
+<main>
+<svg aria-hidden="true" viewBox="0 0 160 140" fill="none" stroke="#cbbdff">
+<circle cx="80" cy="70" r="64" stroke-dasharray="1 6"/><circle cx="80" cy="70" r="54" stroke="#7963ba"/>
+<path d="M80 0 124 70 80 140 36 70Z" stroke="#b491ee"/><path d="M0 70H160M80 0V140" opacity=".4"/>
+<circle cx="80" cy="70" r="32" fill="#101124"/><path d="M68 65v-6a12 12 0 1 1 24 0v6M63 65h34v24H63Z" stroke-width="2.5"/><path d="m80 70 4 6-4 7-4-7Z" fill="#dccfff"/>
+</svg>
+<h1>無限迴廊</h1><small>PRIVATE ACCESS</small>
+<p id="instruction">此入口僅供持有私人金鑰的探索者使用。</p>
+<form id="gate" autocomplete="off">
+<input id="key" type="password" aria-label="私人金鑰" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="輸入私人金鑰" maxlength="80">
+<label><input type="checkbox" id="remember">記住這台私人裝置</label>
+<button type="submit" id="enter">解鎖迴廊</button>
+</form>
+<div id="msg" role="status"></div>
+<footer>私人金鑰留在本機，請勿轉傳。</footer>
+</main>
+<script src="./unlock.js"></script>
+</body></html>
